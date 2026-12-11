@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RutaTlax · Venta de boletos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<section id="pantalla-login" class="login">
+  <div class="login-caja">
+    <div class="marca grande"><span class="logo">RT</span><div><b>RutaTlax</b><small>Sistema de boletos de autobús</small></div></div>
+    <form id="form-login">
+      <label>Usuario<input name="usuario" autocomplete="username" required placeholder="taquilla1"></label>
+      <label>Contraseña<input name="contrasena" type="password" autocomplete="current-password" required></label>
+      <button class="btn primario ancho">Entrar</button>
+      <p id="login-error" class="error-texto"></p>
+    </form>
+    <p class="nota">Inicia sesión con un usuario de MySQL. El rol que tenga en la base define lo que puedes hacer.</p>
+  </div>
+  <div class="login-servicios" id="login-servicios"></div>
+</section>
+
+<section id="pantalla-app" class="oculto">
+  <header class="barra">
+    <div class="marca"><span class="logo">RT</span><b>RutaTlax</b></div>
+    <nav id="menu"></nav>
+    <div class="usuario"><span id="u-nombre"></span><span id="u-rol" class="chip"></span><button id="salir" class="btn chico">Salir</button></div>
+  </header>
+  <div class="servicios-tira" id="tira-servicios"></div>
+  <main id="contenido"></main>
+</section>
+
+<div id="modal" class="modal oculto"><div class="modal-caja"><button class="cerrar" id="modal-cerrar">×</button><div id="modal-cuerpo"></div></div></div>
+<div id="aviso" class="aviso oculto"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
