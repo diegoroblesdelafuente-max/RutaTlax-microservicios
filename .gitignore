@@ -1,0 +1,6 @@
+java/build/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
